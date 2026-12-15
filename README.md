@@ -1,6 +1,9 @@
 ## Android · AI Developer | 이정윤
 
-Android 앱을 개발합니다. FILLIN에서는 제보 등록과 지도 갱신을 구현했고, 든든이에서는 AI 파트장을 맡아 이미지·문자 분석 API를 개발했습니다.
+Android 앱과 AI 분석 API를 개발합니다.
+
+- **FILLIN** · Kotlin과 Jetpack Compose로 제보 등록·상세 조회와 지도 마커 갱신을 구현했습니다. [Android 저장소](https://github.com/FILLIN-UMC/FILLIN_FE)
+- **든든이** · AI 파트장으로 이미지 생성·변조 탐지 모델을 평가하고, FastAPI로 이미지·문자 분석 API를 개발했습니다. [AI 저장소](https://github.com/Dundeuni/Dundeuni-AI)
 
 ## 🛠️ Tech Stacks
 
