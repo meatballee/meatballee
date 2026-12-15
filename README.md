@@ -29,6 +29,7 @@
 ## 🧑‍💻 Contact me
 
 <p>
+  <a href="https://www.notion.so/2cc7b8236c5a80a7bd08ee16d1b89de8"><img alt="Notion" src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&amp;logo=notion&amp;logoColor=white"></a>
   <a href="https://blimey.tistory.com/"><img alt="Tistory" src="https://img.shields.io/badge/Tistory-000000?style=for-the-badge&amp;logo=tistory&amp;logoColor=white"></a>
   <a href="mailto:rexmx5@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
