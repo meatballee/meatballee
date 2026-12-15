@@ -41,7 +41,3 @@
   <a href="https://blimey.tistory.com/"><img alt="Tistory" src="https://img.shields.io/badge/Tistory-000000?style=for-the-badge&amp;logo=tistory&amp;logoColor=white"></a>
   <a href="mailto:rexmx5@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
-
-## 🏅 Stats
-
-<img alt="이정윤의 GitHub 활동 통계" height="165" src="https://github-readme-stats.vercel.app/api?username=meatballee&amp;show_icons=true">
