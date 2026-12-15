@@ -42,4 +42,4 @@
 
 ## 🏅 Stats
 
-<img alt="이정윤의 GitHub 활동 통계" height="165" src="https://github-readme-stats.vercel.app/api?username=rexmx5&amp;show_icons=true">
+<img alt="이정윤의 GitHub 활동 통계" height="165" src="https://github-readme-stats.vercel.app/api?username=meatballee&amp;show_icons=true">
